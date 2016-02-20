@@ -3,7 +3,7 @@ Welcome to the users-and-groups wiki!
 ***
 
 ### 1. Device Types and Categories:
- Following are the device type and categories supported
+ Following are the device types and categories supported
 > Device Types:
 * TABLET
 * MOBILE
